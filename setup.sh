@@ -12,7 +12,7 @@ fi
 if [ "${ID}" = 'rocky' ] ; then
     dnf update --assumeyes --quiet
     dnf remove rootfiles
-    dnf install coreutils systemd ncurses procps-ng openssh-clients vim-minimal sudo which tmux rsync git-core glibc-langpack-en iputils dnf-plugins-core fontconfig dejavu-sans-fonts default-fonts-core --allowerasing --assumeyes --quiet
+    dnf install coreutils systemd ncurses procps-ng openssh-clients vim sudo which tmux rsync git-core glibc-langpack-en iputils dnf-plugins-core fontconfig dejavu-sans-fonts default-fonts-core --allowerasing --assumeyes --quiet
     dnf config-manager --enable crb
     dnf clean all --assumeyes --quiet
     rm -rf /etc/resolv.conf /etc/wsl-distribution.conf /usr/libexec/wsl /usr/share/wsl-setup /etc/wsl.conf
@@ -20,7 +20,7 @@ fi
 
 if [ "${ID}" = 'fedora' ] ; then
     dnf update --assumeyes --quiet
-    dnf install coreutils systemd ncurses procps-ng openssh-clients vim-minimal sudo which tmux rsync git-core glibc-langpack-en iputils fontconfig dejavu-sans-fonts default-fonts-core --allowerasing --assumeyes --quiet
+    dnf install coreutils systemd ncurses procps-ng openssh-clients vim sudo which tmux rsync git-core glibc-langpack-en iputils fontconfig dejavu-sans-fonts default-fonts-core --allowerasing --assumeyes --quiet
     dnf install htop hwloc --assumeyes --quiet
     dnf clean all --assumeyes --quiet
     systemctl disable --now systemd-resolved-monitor.socket systemd-resolved-varlink.socket
