@@ -26,7 +26,6 @@ if ( $EnableSystemd -And !($IsAlpine))
 }
 wsl.exe --terminate $Name
 wsl.exe --user root --distribution $Name rm -f /etc/resolv.conf
-wsl.exe --user root --distribution $Name rm /etc/resolv.conf
 wsl.exe --user root --distribution $Name printf 'nameserver 1.1.1.1\\nnameserver 1.0.0.1\\n' `> /etc/resolv.conf
 
 # User setup
