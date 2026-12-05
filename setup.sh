@@ -32,7 +32,7 @@ fi
 if [ "${ID}" = 'ubuntu' ] ; then
     apt-get update --quiet --yes
     apt-get upgrade --quiet --yes
-    apt-get purge wsl-setup show-motd update-motd snapd openssh-client openssh-server cloud-init git python3 systemd-resolved fontconfig fonts-dejavu-core fonts-liberation networkd-dispatcher --quiet --yes
+    apt-get purge wsl-setup show-motd update-motd snapd openssh-client openssh-server cloud-init cloud-init-base git python3 systemd-resolved fontconfig fonts-dejavu-core fonts-liberation networkd-dispatcher wsl-pro-service ubuntu-wsl --quiet --yes
     apt-get autoremove --purge --quiet --yes
     rm -rf /usr/lib/wsl/wsl-setup /usr/share/wsl /etc/wsl-distribution.conf /etc/wsl.conf /var/lib/cloud /etc/cloud
 fi
@@ -41,7 +41,7 @@ if [ "${ID}" = 'debian' ] ; then
     apt-get update --quiet --yes
     apt-get upgrade --quiet --yes
     apt-get install systemd
-    apt-get purge wsl-setup show-motd update-motd snapd openssh-client openssh-server cloud-init git python3 --quiet --yes
+    apt-get purge wsl-setup show-motd update-motd snapd openssh-client openssh-server cloud-init cloud-init-base git python3 --quiet --yes
     apt-get autoremove --purge --quiet --yes
     rm -f /etc/resolv.conf
 fi
