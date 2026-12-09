@@ -6,7 +6,7 @@ if [ "${ID}" = 'alpine' ] ; then
     sed -i 's/v[0-9]*\.[0-9]*/edge/g' /etc/apk/repositories
     sed -i '$ahttps://dl-cdn.alpinelinux.org/alpine/edge/testing' /etc/apk/repositories
     apk -U --no-cache upgrade
-    apk --no-cache add sudo
+    apk --no-cache add sudo font-dejavu
 fi
 
 if [ "${ID}" = 'rocky' ] ; then
