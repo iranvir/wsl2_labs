@@ -1,5 +1,12 @@
+[safe]
+    bareRepository = explicit
 [init]
     defaultBranch = main
+    defaultObjectFormat = sha256
+    defaultRefFormat = reftable
 [user]
     name = Ranvir Singh
     email = ranvir@numbersandreality.com
+[core]
+    eol = lf
+    autocrlf = false
