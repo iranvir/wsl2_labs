@@ -1,60 +1,57 @@
 {
-  "[css]": {
-    "editor.autoIndent": "advanced",
-    "editor.insertSpaces": false,
-    "editor.tabSize": 2
-  },
-  "[html]": {
-    "editor.autoIndent": "advanced",
-    "editor.insertSpaces": false,
-    "editor.tabSize": 2
-  },
-  "[markdown]": {
-    "editor.wordWrap": "off"
-  },
-  "[yaml]": {
-    "editor.autoIndent": "advanced",
-    "editor.insertSpaces": true,
-    "editor.tabSize": 2
-  },
-  "[json]": {
-    "editor.autoIndent": "advanced",
-    "editor.insertSpaces": true,
-    "editor.tabSize": 2
-  },
-  "chat.agentsControl.enabled": "hidden",
-  "chat.disableAIFeatures": true,
-  "chat.titleBar.openInAgentsWindow.enabled": false,
-  "chat.titleBar.signIn.enabled": false,
-  "editor.detectIndentation": false,
-  "editor.fontSize": 16,
-  "editor.minimap.enabled": false,
-  "editor.multiCursorModifier": "ctrlCmd",
-  "editor.tabCompletion": "on",
-  "editor.wordBasedSuggestions": "matchingDocuments",
-  "explorer.confirmDelete": false,
-  "explorer.confirmDragAndDrop": false,
-  "extensions.ignoreRecommendations": true,
-  "files.eol": "\n",
-  "files.insertFinalNewline": true,
-  "git.enabled": false,
-  "rewrap.autoWrap.enabled": true,
-  "rewrap.wrappingColumn": 80,
-  "scm.autoReveal": false,
-  "security.workspace.trust.enabled": false,
-  "telemetry.telemetryLevel": "off",
-  "terminal.integrated.cursorBlinking": true,
-  "terminal.integrated.cursorStyle": "line",
-  "terminal.integrated.drawBoldTextInBrightColors": false,
-  "terminal.integrated.fontSize": 16,
-  "terminal.integrated.initialHint": false,
-  "update.showReleaseNotes": false,
-  "workbench.activityBar.location": "hidden",
-  "window.commandCenter": false,
-  "window.restoreFullscreen": true,
-  "window.restoreWindows": "none",
-  "workbench.editor.empty.hint": "hidden",
-  "workbench.editor.enablePreview": false,
-  "workbench.layoutControl.enabled": false,
-  "workbench.startupEditor": "none"
+    "[css]": {
+        "editor.autoIndent": "advanced",
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4
+    },
+    "[html]": {
+        "editor.autoIndent": "advanced",
+        "editor.insertSpaces": false,
+        "editor.tabSize": 4
+    },
+    "[markdown]": {
+        "editor.wordWrap": "off",
+        "editor.autoIndent": "advanced",
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    },
+    "[yaml]": {
+        "editor.autoIndent": "advanced",
+        "editor.insertSpaces": true,
+        "editor.tabSize": 4
+    },
+    "chat.agentsControl.enabled": "hidden",
+    "chat.disableAIFeatures": true,
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.titleBar.signIn.enabled": false,
+    "editor.detectIndentation": false,
+    "editor.fontSize": 16,
+    "editor.minimap.enabled": false,
+    "editor.multiCursorModifier": "ctrlCmd",
+    "editor.tabCompletion": "on",
+    "editor.wordBasedSuggestions": "matchingDocuments",
+    "explorer.confirmDelete": false,
+    "explorer.confirmDragAndDrop": false,
+    "extensions.ignoreRecommendations": true,
+    "files.eol": "\n",
+    "files.insertFinalNewline": true,
+    "git.enabled": false,
+    "rewrap.autoWrap.enabled": true,
+    "rewrap.wrappingColumn": 80,
+    "scm.autoReveal": false,
+    "security.workspace.trust.enabled": false,
+    "telemetry.telemetryLevel": "off",
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.drawBoldTextInBrightColors": false,
+    "terminal.integrated.fontSize": 16,
+    "terminal.integrated.initialHint": false,
+    "update.showReleaseNotes": false,
+    "window.commandCenter": false,
+    "window.restoreFullscreen": true,
+    "window.restoreWindows": "none",
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.editor.enablePreview": false,
+    "workbench.layoutControl.enabled": false,
+    "workbench.startupEditor": "none"
 }
