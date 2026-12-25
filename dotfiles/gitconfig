@@ -7,6 +7,3 @@
 [user]
     name = Ranvir Singh
     email = ranvir@numbersandreality.com
-[core]
-    eol = lf
-    autocrlf = false
